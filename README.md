@@ -76,9 +76,7 @@ python main.py
 
 
 
-\## 📸 Screenshots
 
-(Add images here)
 
 
 
