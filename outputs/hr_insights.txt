@@ -1,0 +1,29 @@
+HR INSIGHTS
+
+Performance Distribution:
+Performance
+Medium    344
+High      109
+Low        47
+Name: count, dtype: int64
+
+Average Salary:
+Performance
+Low       52276.808511
+Medium    68539.055233
+High      84657.752294
+Name: Salary, dtype: float64
+
+Average Experience:
+Performance
+Low        7.319149
+Medium    10.029070
+High      11.761468
+Name: Experience, dtype: float64
+
+Training Hours:
+Performance
+Low       16.702128
+Medium    45.023256
+High      83.110092
+Name: TrainingHours, dtype: float64
